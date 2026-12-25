@@ -44,7 +44,7 @@ The report is structured around the complete supply chain flow using a built-in 
 ---
 Dataset:<https://github.com/LaibaaQureshi/SupplyChain-Management/blob/main/SupplyChainDataset.xlsx>
 <br>
-Report:<https://app.powerbi.com/view?r=eyJrIjoiN2JkYThmNmItYzY4NS00MjRjLWI0NTYtNjhiMzhiY2UyMWU0IiwidCI6ImQxZjE0MzQ4LWYxYjUtNGEwOS1hYzk5LTdlYmYyMTNjYmM4MSIsImMiOjEwfQ%3D%3D>
+Report:<https://app.powerbi.com/view?r=eyJrIjoiMjBmODBkNzktNTkwMy00OGI5LTkyY2YtOGNhNzI5NDBhZGU0IiwidCI6ImQxZjE0MzQ4LWYxYjUtNGEwOS1hYzk5LTdlYmYyMTNjYmM4MSIsImMiOjEwfQ%3D%3D>
 <br>
 Dashboard Snip:<https://github.com/LaibaaQureshi/SupplyChain-Management/tree/main/Snip>
 
