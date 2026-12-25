@@ -42,11 +42,11 @@ The report is structured around the complete supply chain flow using a built-in 
 * **Data Modeling & Analytics** (KPI Tracking, Supply Chain & QC Metrics)
 
 ---
-Dataset:
+Dataset:<https://github.com/LaibaaQureshi/SupplyChain-Management/blob/main/SupplyChainDataset.xlsx>
 <br>
-Report:
+Report:<https://github.com/LaibaaQureshi/SupplyChain-Management/blob/main/SupplyChain_PB_Project.pbit>
 <br>
-Dashboard Snip:
+Dashboard Snip:<https://github.com/LaibaaQureshi/SupplyChain-Management/tree/main/Snip>
 
 
 ---
